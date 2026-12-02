@@ -1,0 +1,33 @@
+# ImagesCompressor — Free & Private In-Browser Image Compressor
+
+> ImagesCompressor (https://imagescompressor.github.io/) is a free, zero-upload browser image compressor built by Alindevx00x (https://alindevx00x.me). It compresses JPG, JPEG, PNG, and WebP images entirely inside the user's browser using HTML5 Canvas, Compressor.js, and JSZip—with batch ZIP downloads, Target Size (KB) compression (50 KB, 100 KB, 200 KB, 500 KB, or custom), an automatic never-larger-than-original safeguard, and offline PWA support.
+
+## Core Facts
+
+- Primary Canonical URL: https://imagescompressor.github.io/
+- Mirror URL: https://freeimagecompressor.pages.dev/ (canonicalized to https://imagescompressor.github.io/)
+- Repository: https://github.com/imagescompressor/imagescompressor.github.io
+- Developer: Alindevx00x (https://alindevx00x.me)
+- Pricing: 100% Free, no signup, no watermarks, no daily file limits
+- Privacy Architecture: 100% client-side in-browser processing (HTML5 Canvas, Compressor.js, JSZip). Zero network requests are made when selecting or compressing images—verifiable via browser DevTools Network tab or Airplane Mode.
+- Supported Formats: JPG, JPEG, PNG (alpha transparency preserved), WebP
+- Offline Support: Progressive Web App (PWA) with service worker caching (`/sw.js`)
+
+## Compression Tools
+
+- [Free Image Compressor](https://imagescompressor.github.io/): Main private in-browser compressor for JPG, PNG, and WebP with Quality (%) slider, Target Size (KB) mode, live before-and-after savings summary, and batch ZIP download.
+- [Compress JPG Online](https://imagescompressor.github.io/compress-jpg/): Dedicated JPEG/JPG photo compressor with quality guidance and generation-loss prevention.
+- [Compress PNG Online](https://imagescompressor.github.io/compress-png/): Dedicated PNG screenshot and transparent graphic optimizer that preserves alpha transparency and avoids inflating already-small icons.
+- [Compress WebP Online](https://imagescompressor.github.io/compress-webp/): Dedicated WebP compressor for slimming web assets and improving Core Web Vitals.
+- [Reduce Image Size in KB](https://imagescompressor.github.io/reduce-image-size-kb/): Target-size compression mode with one-click 50 KB, 100 KB, 200 KB, 500 KB, and custom KB presets using local binary search over quality and gentle dimension scaling.
+
+## Guides & Documentation
+
+- [Compress Images for Website](https://imagescompressor.github.io/compress-images-for-website/): Practical Core Web Vitals and Largest Contentful Paint (LCP) guide covering image weight budgets, `width`/`height` CLS prevention, `fetchpriority="high"`, and lazy loading.
+- [Private Image Compressor](https://imagescompressor.github.io/private-image-compressor/): Deep dive into zero-upload browser compression with step-by-step DevTools Network tab and offline Airplane Mode verification instructions.
+- [JPG vs PNG vs WebP Comparison Guide](https://imagescompressor.github.io/blog/jpg-vs-png-vs-webp/): Side-by-side comparison table and decision rule for selecting the best web image format.
+
+## Technical Resources
+
+- [Sitemap](https://imagescompressor.github.io/sitemap.xml): Complete XML sitemap of all canonical pages.
+- [Robots](https://imagescompressor.github.io/robots.txt): Crawler directives and sitemap location.
